@@ -1,12 +1,3 @@
-<?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- iOS / Clean Dark Theme Palette -->
-    <color name="background">#000000</color>
-    <color name="surface">#1C1C1E</color>
-    <color name="text_primary">#FFFFFF</color>
-    <color name="text_secondary">#8E8E93</color>
-
-    <!-- Your Chosen Dark Blue Accent (Optimized for Dark Mode visibility) -->
-    <color name="accent">#0A84FF</color>
-    <color name="accent_ripple">#330A84FF</color>
+    <!-- Inherits consistent dark multimedia player styling from values/themes.xml -->
 </resources>
